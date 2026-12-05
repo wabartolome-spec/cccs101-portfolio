@@ -16,6 +16,8 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
@@ -31,12 +33,63 @@
             <h2>Computational Thinking</h2>
             <div class="cards-grid">
                 <article class="card">
-                    <h3>Payroll Computation Flowchart</h3>
-                    <p>An ISO-standard flowchart and matching pseudocode that compute gross pay, deductions, and net pay for an employee.</p>
+                    <h3>Municipal Smart Water Tariff Billing System</h3>
+                    <p=class "artifact-meta"><strong>Laboratory Exercise 2 | Flowchart | Skills: Sequence, Input, & Output</strong></p>
+                    <figure>
+                        <img src="assets/images/smart-water.webp" alt="A Flowchart that starts, inputs volumetric_consumption and is_senior, evaluates the volumetric_consumption." width="450" height="750"
+                        <figcaption>Smart Water Tariff System Flowchart on draw.io</figcaption>
+                    </figure>
+                    <p><strong>What I did:</strong> I turned a Water Tariff System into a flowchart, using parallelograms for input, and rectangles for computations.</p>
+                    <p><strong>What I learned:</strong> Computing various fields such as minimum consuption, discounts, and fees.</p>
                 </article>
                 <article class="card">
-                    <h3>ATM Withdrawal Algorithm</h3>
-                    <p>A decision-heavy flowchart that validates a PIN, checks the balance, and dispenses cash only when every condition passes.</p>
+                    <h3>Academic Standing & Latin Honors Eligibility Checker</h3>
+                    <p=class "artifact-meta"><strong>Laboratory Exercise 2 | Pseudocode | Skills: Computation</strong></p>
+                    <pre><code>BEGIN
+PROMPT “Enter student name: ” 
+INPUT student_name 
+PROMPT “Enter GWA: ” 
+INPUT general_weighted_status 
+PROMPT “Enter total credit units: ” 
+INPUT total_credit_units 
+PROMPT “Enter number of failing grades: ” 
+INPUT failing_count 
+PROMPT “Has violations?: ” 
+INPUT has_violations 
+    IF general_weighted average > 3.00 THEN 
+        SET final_standing <- Disqualified / Non-Graduating 
+    ENDIF 
+
+IF failing_count < 0 AND general_weighted_average > 1.75 <= 2.00 THEN 
+    SET final_standing <- Academic Distiction 
+ELSE 
+    SET final_standing <- Regular Graduating 
+ENDIF
+
+IF has_violation == TRUE THEN 
+    SET final_standing <- Regular Graduating 
+ENDIF
+
+IF general_weighted_average = 1.00 <= 1.20 THEN 
+    SET final_standing <- Summa Cum Laude 
+ELSEIF general_weighted_average > 1.20 <= 1.45 THEN 
+    SET final_standing <- Magna Cum Laude 
+ELSEIF general_weighted_average = 1.00 <= 1.20 THEN 
+    SET final_standing <- Cum Laude 
+ELSE 
+    NONE 
+ENDIF
+
+DISPLAY "--- CSPC ACADEMIC STANDING ---" 
+DISPLAY "Student Name: ", student_name 
+DISPLAY "GWA: ", general_weighted_average 
+DISPLAY "Total Credit Units: ", total_credit_units 
+DISPLAY "Failing Grades: ", failing_count 
+DISPLAY "Has Violations: ", has_violations 
+DISPLAY “Final Standing: “ final_standing  
+                    END</code></pre>
+                    <p><strong>What I did:</strong> I created a Pseudocode that checks a student's academic standing and eligibility for latin honors.</p>
+                    <p><strong>What I learned:</strong> Order of operations and conditions are important as shown here.</p>
                 </article>
             </div>
         </section>
@@ -71,7 +124,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>&copy; 2026 Wayne Matthew P. Bartolome | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
         <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
     </footer>
 </body>
