@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Domains | CCCS 101 Student Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
     <header class="site-header">
         <div class="logo">
             <a href="index.html">CCCS 101 Portfolio</a>
@@ -16,14 +20,50 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
-                <li><a href="domains.html"class="active" aria-current="page">Domains</a></li>
+                <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
                 <li><a href="reflections.html">Reflections</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="container">
+    <!-- Hidden state controller -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
+
+    <!-- Top Header / Toggle Button -->
+    <header class="topbar">
+        <label for="sidebar-toggle" class="toggle-btn">
+            <span aria-hidden="true">☰</span> Menu
+        </label>
+    </header>
+
+    <!-- Dark backdrop for mobile (clicking it closes the sidebar) -->
+    <label for="sidebar-toggle" class="sidebar-overlay">
+        <span class="sr-only">✕</span>
+    </label>
+
+    <!-- Left Sidebar Addon -->
+    <aside class="left-sidebar">
+        <div class="sidebar-header">
+            <h2>Side Content</h2>
+            <label for="sidebar-toggle" class="close-btn">
+                <span aria-hidden="true">✕</span>
+            </label>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11004887/" target="_blank" rel="noopener noreferrer">Cloud
+                Computing for Healthcare</a>
+            <a href="https://www.pmi.org/learning/library/computers-construction-industry-aided-capabilities-5703"
+                target="_blank" rel="noopener noreferrer">Computing in Civil Engineering</a>
+            <a href="https://thequantuminsider.com/2026/04/24/history-of-quantum-computing/" target="_blank"
+                rel="noopener noreferrer">History of Quantum Computing</a>
+            <a href="https://www.scribd.com/document/897614155/CHAPTER1-5" target="_blank"
+                rel="noopener noreferrer">Automatic Water System for Crop Efficiency</a>
+        </nav>
+    </aside>
+
+    <main id="main-content" class="container">
         <section class="hero-section">
             <h1>Domains</h1>
             <p class="subtitle">Selected artifacts from CCCS 101: Introduction to Computing</p>
@@ -33,42 +73,99 @@
             <h2>Applied Fields</h2>
             <div class="cards-grid">
                 <article class="card">
-                    <h3>Payroll Computation Flowchart</h3>
-                    <p>An ISO-standard flowchart and matching pseudocode that compute gross pay, deductions, and net pay for an employee.</p>
+                    <h3>Healthcare</h3>
+                    <p>
+                        In the field of <strong>Healthcare</strong>, Cloud Computing has emerged as a transformative
+                        force in
+                        healthcare and biomedical sciences, offering scalable, on-demand resources for managing vast
+                        amounts of data.
+                        This review explores the integration of cloud computing within these fields,
+                        highlighting its pivotal role in enhancing data management, security, and accessibility.
+                        We examine the application of cloud computing in various healthcare domains,
+                        including electronic medical records, telemedicine, and personalized patient care, as well
+                        as its impact on bioinformatics research, particularly in genomics, proteomics, and
+                        metabolomics.
+                        <br>
+                        <br>The review also addresses the challenges and ethical considerations associated with
+                        cloud-based
+                        healthcare solutions, such as data privacy and cybersecurity. By providing a comprehensive
+                        overview,
+                        they aim to assist readers in understanding the significance of cloud computing in modern
+                        medical
+                        applications and its potential to revolutionize both patient care and biomedical research.
+                    </p>
                 </article>
                 <article class="card">
-                    <h3>ATM Withdrawal Algorithm</h3>
-                    <p>A decision-heavy flowchart that validates a PIN, checks the balance, and dispenses cash only when every condition passes.</p>
+                    <h3>Civil Engineering</h3>
+                    <p>
+                        The software houses have attempted to provide design software catering for the variety of
+                        infrastructure design fields in an integrated manner. However, general purpose software may be
+                        used in the same manner at a fraction of the cost of design software. When planning the
+                        construction phase, various project management methods are used to estimate factors such as
+                        cost, schedule and resourcing.
+                    </p>
                 </article>
             </div>
         </section>
 
         <section id="emerging-tech" class="project-group">
             <h2>Emerging Tech</h2>
-            <div class="cards-grid">
-                <article class="card">
-                    <h3>Number Systems Worksheet</h3>
-                    <p>Step-by-step conversions between binary, decimal, and hexadecimal, including two's complement signed values.</p>
-                </article>
-                <article class="card">
-                    <h3>Linux File Management Log</h3>
-                    <p>A terminal session that builds a directory tree with <code>mkdir</code>, <code>cd</code>, <code>cp</code>, and <code>mv</code> using absolute and relative paths.</p>
-                </article>
-            </div>
+            <article class="card">
+                <h3>Quantum Computing</h3>
+                <p>
+                    <strong>Quantum Computing</strong> uses quantum mechanics to process information with qubits
+                    instead of classical bits, allowing certain complex calculations to run exponentially faster
+                    than on traditional computers. Rather than replacing regular computers, quantum systems are
+                    designed to complement them for specialized tasks like simulating molecules and optimizing
+                    massive systems.
+                    <br>
+                    <br> One of the benefits of Quantum Computing is that the possibility of simulating complex
+                    chemical reactions and physical systems to speed up drug design, battery chemistry, and carbon
+                    capture, this can lead to breakthroughs in material science. However, one of the risks
+                    <strong>"Harvest Now, Decrypt Later"</strong> attacks since Fault-tolerant quantum computers
+                    running Shor's algorithm could crack widely used public-key encryption, potentially putting
+                    current communication systems in danger.
+                </p>
+            </article>
         </section>
 
         <section id="local-needs" class="project-group">
             <h2>Local Needs</h2>
-            <div class="cards-grid">
-                <article class="card">
-                    <h3>DNS Resolution Trace</h3>
-                    <p>A labeled walkthrough of how a browser resolves a domain name through the resolver, root, TLD, and authoritative servers.</p>
-                </article>
-                <article class="card">
-                    <h3>Home Network Security Audit</h3>
-                    <p>A checklist applying the CIA triad and defense-in-depth to a typical home Wi-Fi network.</p>
-                </article>
-            </div>
+            <article class="card">
+                <h3>The Need</h3>
+                <p>As of currently, my municipality <strong>Nabua, Cam. Sur</strong> has a need in <strong>Agricultural
+                        & Water Automation.</strong> Local engineering initiatives in Nabua point to a growing need for
+                    automated
+                    water distribution controls and modern farming tech to help local producers manage climate and
+                    supply challenges.</p>
+                <h3>Who is Affected</h3>
+                <p><strong>Upland & Rainfed Rice Farmers:</strong> Growers in upland zones—such as Barangay
+                    Malawag—depend heavily on
+                    timely irrigation to maintain multiple cropping cycles and avoid yield drops during dry spells.<br>
+                    <br>
+                    <strong>Lowland Farmers & Farm Laborers:</strong> Farmers and daily agricultural workers in
+                    flood-prone barangays—such as San Roque Madawon and San Vicente Ogbon—lose crops, income, and
+                    workdays when fields stay submerged.<br>
+                    <br>
+                    <strong>Livestock, Vegetable & High-Value Crop Growers:</strong> Local producers supported by the
+                    Municipality of Nabua Agriculture Office face water-stress and heat risks to animals and crops when
+                    water supply is irregular.<br>
+                </p>
+                <h3>A Computing Solution</h3>
+                <p>
+                    <strong>Edge-to-Cloud Stack:</strong> Sensor nodes sending periodic readings (moisture, tank level,
+                    pH, turbidity,
+                    pump runtime) over GSM/SMS or LoRa/Wi-Fi to a lightweight dashboard (such as Firebase or local web
+                    UI) plus SMS alerts for anomalies.
+                </p>
+                <h3>A Risk to Manage</h3>
+                <p>
+                    In Nabua, Camarines Sur, managing agricultural and water automation is a high-stakes risk because
+                    the town sits in a low-lying catch basin of the Bicol River Basin while also having rainfed upland
+                    pockets—meaning farms and local water systems face both severe seasonal flooding and dry-spell or El
+                    Niño water stress.
+                </p>
+            </article>
         </section>
     </main>
 
@@ -77,4 +174,5 @@
         <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
     </footer>
 </body>
+
 </html>
