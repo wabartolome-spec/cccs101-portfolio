@@ -3,7 +3,7 @@
 **Student:** Wayne Matthew P. Bartolome
 **Section:** BSCS 1A
 **GitHub repository:** https://github.com/wabartolome-spec/cccs101-portfolio
-**Live site:** https://wabartolome.github.io/cccs101-portfolio/
+**Live site:** https://wabartolome-spec.github.io/cccs101-portfolio/
 
 ## Pages:
 - index.html: Home page with featured learning areas
