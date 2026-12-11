@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reflections | CCCS 101 Student Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
     <header class="site-header">
         <div class="logo">
             <a href="index.html">CCCS 101 Portfolio</a>
@@ -17,45 +21,88 @@
                 <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="domains.html">Domains</a></li>
-                <li><a href="reflections.html"class="active" aria-current="page">Reflections</a></li>
+                <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="container">
+    <!-- Hidden state controller -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
+
+    <!-- Top Header / Toggle Button -->
+    <header class="topbar">
+        <label for="sidebar-toggle" class="toggle-btn">
+            <span aria-hidden="true">☰</span> Menu
+        </label>
+    </header>
+
+    <!-- Dark backdrop for mobile (clicking it closes the sidebar) -->
+    <label for="sidebar-toggle" class="sidebar-overlay">
+        <span class="sr-only">✕</span>
+    </label>
+
+    <!-- Left Sidebar Addon -->
+    <aside class="left-sidebar">
+        <div class="sidebar-header">
+            <h2>My Digital Citizenship Commitments</h2>
+            <label for="sidebar-toggle" class="close-btn">
+                <span aria-hidden="true">✕</span>
+            </label>
+        </div>
+
+        <article class="container">
+            <h3>Commitments:</h3>
+            <p>
+                1. Empathy & Respect
+                2. Information Integrity
+                3. Balance & Wellness
+                4. Law & Credit
+        </article>
+    </aside>
+
+    <main id="main-content" class="container">
         <section class="hero-section">
             <h1>Reflections</h1>
-            <p class="subtitle">Selected artifacts from CCCS 101: Introduction to Computing</p>
+            <p class="subtitle">Reflections on Ethics, Digital Citizenship, and Growth</p>
         </section>
 
-        <section id="digital-citizenship" class="project-group">
+        <article id="digital-citizenship" class="reflection">
             <h2>Digital Citizenship</h2>
-            <div class="cards-grid">
-                <article class="card">
-                    <h3>Payroll Computation Flowchart</h3>
-                    <p>An ISO-standard flowchart and matching pseudocode that compute gross pay, deductions, and net pay for an employee.</p>
-                </article>
-                <article class="card">
-                    <h3>ATM Withdrawal Algorithm</h3>
-                    <p>A decision-heavy flowchart that validates a PIN, checks the balance, and dispenses cash only when every condition passes.</p>
-                </article>
-            </div>
-        </section>
+            <p>
+                As an individual of early Generation Z, I was amazed and in awe when I first discover the internet for
+                the first time thanks to my parents buying a wifi router for the house. However, as I grew up, I came
+                across multiple deepfakes and misinformations across multiple social media platforms.<br>
+                <br>
+                This experience made me realize that digital citizenship goes beyond simply knowing how to use
+                technology; it requires the ethical responsibility and critical thinking. Amplifying misinformation only
+                harms
+                the online community and erodes public trust, on top of alienating those victims of such cybercrimes. As
+                active participants in digital spaces, our clicks and
+                shares carry real-world consequences.<br>
+                <br>
+                Moving forward, I will commit to pausing and fact-checking information using credible sources before
+                sharing anything online. I will politely encourage my friends to verify claims and promote
+                respectful, constructive dialogue in every digital space I engage with.
+            </p>
+        </article>
 
-        <section id="growth" class="project-group">
+        <article id="growth" class="reflection">
             <h2>Growth</h2>
-            <div class="cards-grid">
-                <article class="card">
-                    <h3>Number Systems Worksheet</h3>
-                    <p>Step-by-step conversions between binary, decimal, and hexadecimal, including two's complement signed values.</p>
-                </article>
-                <article class="card">
-                    <h3>Linux File Management Log</h3>
-                    <p>A terminal session that builds a directory tree with <code>mkdir</code>, <code>cd</code>, <code>cp</code>, and <code>mv</code> using absolute and relative paths.</p>
-                </article>
-            </div>
-        </section>
+            <p>
+                When I first entered this course, I was very nervous, thinking that schoolwork is everything, that I
+                required techical depth, and memorizing synthax. Moving forward with basic tutorials, and I learned to
+                debug complex errors. Structure perfect algorithms, and collaborate on software projects.<br>
+                <br>
+                This technical growth shifted my mindset from merely writing code from a PDF to creating my own code to
+                systematically solve real-world problems. I realized that adaptability is fundementally better than
+                stagnation. To only focus on a single programming language narrows my skills with coding. <br>
+                <br>
+                From now on, I will build virtual worlds to strengthen my portfolio. Contribute to open-source
+                communities, and prepare for industry internships. By combining strong foundational skills with
+                practical teamwork, I am ready to transition from a student to a game developer.
+            </p>
+        </article>
     </main>
 
     <footer class="site-footer">
@@ -63,4 +110,5 @@
         <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
     </footer>
 </body>
+
 </html>

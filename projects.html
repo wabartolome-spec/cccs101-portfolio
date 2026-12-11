@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | CCCS 101 Student Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
     <header class="site-header">
         <div class="logo">
             <a href="index.html">CCCS 101 Portfolio</a>
@@ -23,7 +27,7 @@
         </nav>
     </header>
 
-    <main class="container">
+    <main id="main-content" class="container">
         <section class="hero-section">
             <h1>Laboratory Projects</h1>
             <p class="subtitle">Selected artifacts from CCCS 101: Introduction to Computing</p>
@@ -34,17 +38,23 @@
             <div class="cards-grid">
                 <article class="card">
                     <h3>Municipal Smart Water Tariff Billing System</h3>
-                    <p=class "artifact-meta"><strong>Laboratory Exercise 2 | Flowchart | Skills: Sequence, Input, & Output</strong></p>
-                    <figure>
-                        <img src="assets/images/smart-water.webp" alt="A Flowchart that starts, inputs volumetric_consumption and is_senior, evaluates the volumetric_consumption." width="450" height="750"
-                        <figcaption>Smart Water Tariff System Flowchart on draw.io</figcaption>
+                    <p class="artifact-meta"><strong>Laboratory Exercise 2 | Flowchart | Skills: Sequence, Input, &
+                            Output</strong></p>
+                    <figure> <img src="assets/images/smart-water.svg"
+                            alt="A Flowchart that starts, inputs volumetric_consumption and is_senior, evaluates the volumetric_consumption."
+                            width="800" height="1250"> <figcaption>Water Tariff System Flowchart on draw.io</figcaption>
                     </figure>
-                    <p><strong>What I did:</strong> I turned a Water Tariff System into a flowchart, using parallelograms for input, and rectangles for computations.</p>
-                    <p><strong>What I learned:</strong> Computing various fields such as minimum consuption, discounts, and fees.</p>
+
+                        <p><strong>What I did:</strong> I turned a Water Tariff System into a flowchart, using
+                            parallelograms for input, and rectangles for computations.</p>
+                        <p><strong>What I learned:</strong> Computing various fields such as minimum consuption,
+                            discounts, and fees.</p>
                 </article>
+
                 <article class="card">
                     <h3>Academic Standing & Latin Honors Eligibility Checker</h3>
-                    <p=class "artifact-meta"><strong>Laboratory Exercise 2 | Pseudocode | Skills: Computation</strong></p>
+                    <p class="artifact-meta"><strong>Laboratory Exercise 2 | Pseudocode | Skills: Computation</strong>
+                    </p>
                     <pre><code>BEGIN
 PROMPT “Enter student name: ” 
 INPUT student_name 
@@ -57,25 +67,25 @@ INPUT failing_count
 PROMPT “Has violations?: ” 
 INPUT has_violations 
     IF general_weighted average > 3.00 THEN 
-        SET final_standing <- Disqualified / Non-Graduating 
+        SET final_standing &lt;- Disqualified / Non-Graduating 
     ENDIF 
 
-IF failing_count < 0 AND general_weighted_average > 1.75 <= 2.00 THEN 
-    SET final_standing <- Academic Distiction 
+IF failing_count &lt; 0 AND general_weighted_average > 1.75 &lt;= 2.00 THEN 
+    SET final_standing &lt;- Academic Distiction 
 ELSE 
-    SET final_standing <- Regular Graduating 
+    SET final_standing &lt;- Regular Graduating 
 ENDIF
 
 IF has_violation == TRUE THEN 
-    SET final_standing <- Regular Graduating 
+    SET final_standing &lt;- Regular Graduating 
 ENDIF
 
-IF general_weighted_average = 1.00 <= 1.20 THEN 
-    SET final_standing <- Summa Cum Laude 
-ELSEIF general_weighted_average > 1.20 <= 1.45 THEN 
-    SET final_standing <- Magna Cum Laude 
-ELSEIF general_weighted_average = 1.00 <= 1.20 THEN 
-    SET final_standing <- Cum Laude 
+IF general_weighted_average = 1.00 &lt;= 1.20 THEN 
+    SET final_standing &lt;- Summa Cum Laude 
+ELSEIF general_weighted_average > 1.20 &lt;= 1.45 THEN 
+    SET final_standing &lt;- Magna Cum Laude 
+ELSEIF general_weighted_average = 1.00 &lt;= 1.20 THEN 
+    SET final_standing &lt;- Cum Laude 
 ELSE 
     NONE 
 ENDIF
@@ -87,9 +97,11 @@ DISPLAY "Total Credit Units: ", total_credit_units
 DISPLAY "Failing Grades: ", failing_count 
 DISPLAY "Has Violations: ", has_violations 
 DISPLAY “Final Standing: “ final_standing  
-                    END</code></pre>
-                    <p><strong>What I did:</strong> I created a Pseudocode that checks a student's academic standing and eligibility for latin honors.</p>
-                    <p><strong>What I learned:</strong> Order of operations and conditions are important as shown here.</p>
+END                 </code></pre>
+                    <p><strong>What I did:</strong> I created a Pseudocode that checks a student's academic standing
+                        and eligibility for latin honors.</p>
+                    <p><strong>What I learned:</strong> Order of operations and conditions are important as shown
+                        here.</p>
                 </article>
             </div>
         </section>
@@ -98,12 +110,93 @@ DISPLAY “Final Standing: “ final_standing
             <h2>Computer Systems &amp; CLI</h2>
             <div class="cards-grid">
                 <article class="card">
-                    <h3>Number Systems Worksheet</h3>
-                    <p>Step-by-step conversions between binary, decimal, and hexadecimal, including two's complement signed values.</p>
+                    <h3>Processing an Array</h3>
+                    <p class="artifact-meta"><strong>Free Time | Pseudocode | Skills: Data Representation</strong></p>
+                    <pre><code>
+BEGIN
+    DECLARE scores : ARRAY[1:4] OF INTEGER
+    DECLARE maxScore : INTEGER
+    DECLARE i : INTEGER
+
+    SET scores &lt;- [72, 89, 94, 81]
+    SET maxScore &lt;- scores[1]
+
+    FOR i &lt;- 2 TO 4 DO
+        IF scores[i] > maxScore THEN
+            SET maxScore &lt;- scores[i]
+        END IF
+    END FOR
+
+    OUTPUT "Highest score is: ", maxScore
+END
+                        </code></pre>
+                    <p><strong>What I did:</strong> I creaded an Array that shows how data representation comes
+                        together
+                        in a complete algorithm to find the highest score in a list:</p>
+                    <p><strong>What I learned:</strong> I learned to perform data presentation using an algorithm.
+                    </p>
                 </article>
+
                 <article class="card">
-                    <h3>Linux File Management Log</h3>
-                    <p>A terminal session that builds a directory tree with <code>mkdir</code>, <code>cd</code>, <code>cp</code>, and <code>mv</code> using absolute and relative paths.</p>
+                    <h3>Directory Tree Creation</h3>
+                    <p class="artifact-meta"><strong>Free Time | Pseudocode | Skills: Command-Line Work</strong></p>
+                    <pre><code>
+HP@DESKTOP-PIU0CMP UCRT64 ~
+$ cd ~
+
+HP@DESKTOP-PIU0CMP UCRT64 ~
+$ pwd
+/c/Users/HP
+
+HP@DESKTOP-PIU0CMP UCRT64 ~
+$ cd Desktop
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop
+$ mkdir -p /c/Users/HP/Desktop/project-demo/src/components
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop
+$ mkdir -p /c/Users/HP/Desktop/projectdemo/assets/images
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop
+$ cd project-demo
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo
+$ touch README.md
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo
+$ touch src/index.js
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo
+$ cp README.md src/README_COPY.mdF
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo
+$ cp -r /c/Users/HP/Desktop/project-demo/assets /c/Users/HP/Desktop/project-demo/src/
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo
+$ cd src
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo/src
+$ mv README_COPY.md ../NOTES.md
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo/src
+$ cd ..
+
+HP@DESKTOP-PIU0CMP UCRT64 ~/Desktop/project-demo
+$ find .
+.
+./assets
+./assets/images
+./NOTES.md
+./README.md
+./src
+./src/assets
+./src/assets/images
+./src/components
+./src/index.js
+                        </code></pre>
+                    <p><strong>What I did:</strong> I created a Directory Tree using absolute and relative paths.
+                    </p>
+                    <p><strong>What I learned:</strong> I learned to remember absolute and relative paths.</p>
                 </article>
             </div>
         </section>
@@ -112,12 +205,92 @@ DISPLAY “Final Standing: “ final_standing
             <h2>Networks &amp; Security</h2>
             <div class="cards-grid">
                 <article class="card">
-                    <h3>DNS Resolution Trace</h3>
-                    <p>A labeled walkthrough of how a browser resolves a domain name through the resolver, root, TLD, and authoritative servers.</p>
+                    <h3>Bicol River Telemeter Flood Alert & Siren Escalation</h3>
+                    <p class="articfact-meta">
+                        <strong>Laboratory Exercise 2 | Pseudocode | Skills: Networking</strong>
+                    </p>
+                    <pre><code>
+ALGORITHM BicolRiverTelemeteredFloodAlert&SirenEscalation 
+BEGIN 
+    SET water_level &lt;- 0.0 
+    SET max_water_level &lt;- 10.0 
+    SET min_water_level &lt;- 0.0 
+    SET hourly_rise_rate &lt;- 2.0 
+    SET current_hour &lt;- 1 
+    SET max_hour &lt;- 12 
+    SET next_hour &lt;- 1 
+
+    WHILE current_hour &lt;= current_hour DO 
+        SET current_hour &lt;- current_hour + next_hour 
+    ENDWHILE
+
+    WHILE hour = 1 TO 12 DO 
+        IF water_level &lt; 3.0 THEN 
+            DISPLAY "STATUS: NORMAL (Green Light)" 
+        ELSEIF 3.0  >= water_level  &lt; 5.0 THEN 
+            DISPLAY "STATUS: ALERT (Yellow Light)" 
+            LOG hourly_rise_rate 
+        ELSEIF 5.0 >= water_level  &lt; 7.0 THEN 
+            DISPLAY "STATUS: PRE-EVACUATION (Orange Light)" 
+        ELSEIF water_level  >= 7.0 THEN 
+            DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)" 
+            SET total_critical_status &lt;- 0 
+            SET critical_hours &lt;- 1 
+            SET total_critical_status &lt;- total_critical_status + critical_hours 
+        ELSE 
+            NONE 
+        ENDIF 
+    ENDWHILE 
+
+    SET average_level &lt;- water_level / current_hour 
+
+    IF water_level > peak_water_level THEN 
+        SET peak_water_level = water_level 
+    END IF 
+
+    DISPLAY "Hours: ", “Hour “ current_hour 
+    DISPLAY “Water Level “ water_level “ m” 
+    DISPLAY "Peak Water Level: ", peak_water_level “ m” 
+    DISPLAY "Average Water Levels: ", average_water_level “ m” 
+    DISPLAY "Total Critical Hours: ", total_critical_status “ hours” 
+END                        </code></pre>
+                    <p><strong>What I did:</strong> I created a Pseudocode that tracks the water levels of a flood.
+                    </p>
+                    <p><strong>What I learned:</strong> Networking various conditions together.</p>
                 </article>
                 <article class="card">
-                    <h3>Home Network Security Audit</h3>
-                    <p>A checklist applying the CIA triad and defense-in-depth to a typical home Wi-Fi network.</p>
+                    <h3>Packet Router / Forwarding Loop</h3>
+                    <p class="artifact-meta"><strong>Free Time | Pseudocode | Skills: Networking</strong></p>
+                    <pre><code>
+BEGIN
+    LOOP forever
+        RECEIVE packet FROM any_interface
+        VALIDATE checksum(packet)
+        IF checksum invalid THEN
+            DROP packet
+            CONTINUE
+        END IF
+
+        DECREMENT packet.ttl
+        IF packet.ttl &lt;= 0 THEN
+            SEND icmp_time_exceeded TO packet.source_ip
+            DROP packet
+            CONTINUE
+        END IF
+
+        LOOKUP next_hop IN routing_table FOR packet.dest_ip
+        IF route_found THEN
+            FORWARD packet TO next_hop.interface
+        ELSE
+            SEND icmp_host_unreachable TO packet.source_ip
+            DROP packet
+        END IF
+    END LOOP
+END
+                    </code></pre>
+                    <p><strong>What I did:</strong> I created a full Packet Router and Forwarding Loop </p>
+                    <p><strong>What I learned:</strong> I learned to outline network logic—like socket connections,
+                        retries, routing, or packet handling—in plain, language-independent steps.</p>
                 </article>
             </div>
         </section>
@@ -128,4 +301,5 @@ DISPLAY “Final Standing: “ final_standing
         <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
     </footer>
 </body>
+
 </html>
