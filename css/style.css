@@ -459,3 +459,18 @@ body {
     border-radius: 50%;
     object-fit: cover;
 }
+
+/* Shared focus-visible style for both links and buttons */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #005fcc;
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+/* Optional: Distinct style for inline text links */
+p a:focus-visible {
+    outline: 2px solid #005fcc;
+    outline-offset: 2px;
+    background-color: rgba(0, 95, 204, 0.1);
+}
