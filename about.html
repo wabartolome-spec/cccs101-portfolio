@@ -27,78 +27,111 @@
         </nav>
     </header>
 
-    <!-- Hidden state controller -->
-    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
-
-    <!-- Top Header / Toggle Button -->
-    <header class="topbar">
-        <label for="sidebar-toggle" class="toggle-btn">
-            <span aria-hidden="true">☰</span> Menu
-        </label>
-    </header>
-
-    <!-- Dark backdrop for mobile (clicking it closes the sidebar) -->
-    <label for="sidebar-toggle" class="sidebar-overlay">
-        <span class="sr-only">✕</span>
-    </label>
-
-    <!-- Left Sidebar Addon -->
-    <aside class="left-sidebar">
-        <div class="sidebar-header">
-            <h2>Side Content</h2>
-            <label for="sidebar-toggle" class="close-btn">
-                <span aria-hidden="true">✕</span>
-            </label>
-        </div>
-
-        <article class="container">
-            <h3>Quick Facts:</h3>
-            <p>
-                1. Has an interest in Game Development, along with the processes of creating Video Games.<br>
-                2. Favorite Game Genre is Real-Time Strategy.<br>
-                3. Favorite Genre of Fiction is Science Fiction.
-            </p>
-            <h3>Goal:</h3>
-            <p>To become an Indie Game Developer.</p>
-        </article>
-    </aside>
-
     <main id="main-content" class="container">
         <section class="hero-section">
             <img src="assets/images/profile.webp" alt="Profile Photo" class="circle-img" width="300" height="300">
             <h1>About</h1>
-            <p class="subtitle">Hello! I am Wayne Matthew P. Bartolome, a Student in Computer Science!</p>
+            <p class="subtitle">
+                Hello! I am Wayne Matthew P. Bartolome, a Student in Computer Science! A future Indie Game Developer, I
+                worked hard in this semester to learn and introduce myself to Computing.
+            </p>
         </section>
 
-        <section class="card">
-            <h2 id="Profile">🖼️ Profile</h2>
-            <dl>
-                <dt><strong>Program</strong></dt>
-                <dd>• Bachelor in Science of Computer Science</dd>
-                <dt><strong>Year and Section</strong></dt>
-                <dd>• 2026-2027, BSCS 1A</dd>
-                <dt><strong>Hometown</strong></dt>
-                <dd>• Nabua, Camarines Sur</dd>
-                <dt><strong>Interests</strong></dt>
-                <dd>
-                    • Gunpla Model kits<br>
-                    • Gaming<br>
-                    • Writing & Reading<br>
-                    • Sketching<br>
-                    • Science Fiction
-                </dd>
-            </dl>
-        </section> <br>
+        <section id="Main-Profile" class="container">
+            <h2>Main Profile</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3 id="Profile">🖼️ Profile</h3>
+                    <div>
+                        <dl>
+                            <dt>
+                                <h4>&#x1F393; Program</h4>
+                            </dt>
+                            <dd>• Bachelor in Science of Computer Science</dd>
+                            <dt>
+                                <h4>&#x1F4C5; Year and Section</h4>
+                            </dt>
+                            <dd>• 2026-2027, BSCS 1A</dd>
+                            <dt>
+                                <h4>&#x2690; Hometown</h4>
+                            </dt>
+                            <dd>• Nabua, Camarines Sur</dd>
+                            <dt>
+                                <h4>&#x2606; Interests</h4>
+                            </dt>
+                            <dd>
+                                • Game Development<br>
+                                • Game Design<br>
+                                • Semantic HTML5<br>
+                                • Github
+                            </dd>
+                        </dl>
+                </article>
 
-        <section class="card">
-            <h2 id="Skills">📄 Skills</h2>
-            <p>
-                • Input & Output <br>
-                • Sequencing <br>
-                • Networking <br>
-                • Sequencing <br>
-            </p>
-        </section> <br>
+                <article class="card">
+                    <h3 id="Bio">Why Computer Science?</h3>
+                    <p>
+                        Computer Science is a versitle program that teaches me the ways of programming and computing. It
+                        allows me to learn how to create, update, and deploy software and program to other people on the
+                        internet. Additionally, some Game Developers were Computer Science students, so I see Computer
+                        Scicence as a way to help me become a Game Developer myself.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="Main-Profile" class="container">
+            <h2>Skill & Tools</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3 id="Skills"> &lt;> Skills I've Developed</h3>
+                    <p>
+                        • Semantic HTML5 Structure and CCS Styling <br>
+                        • WCAG 2.2 Accessibility <br>
+                        • Networking <br>
+                        • Project Tree Directory Creation <br>
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3 id="Tools"> &#x1F9F0; My Tools</h3>
+                    <div class="cards-grid">
+                        <p>
+                            • <strong>Editor:</strong> Visual Studio Code <br>
+                            • <strong>Coding Language:</strong> HTML5 <br>
+                            • <strong>Stylesheet Language:</strong> CSS <br>
+                            • <strong>Quality Assurance</strong>: Lighthouse, W3C Nu Html Tracker, and CSS
+                            Validation Service
+                            <br>
+                            • <strong>Browser Tested</strong>: Microsoft Edge, Chrome, Opera GX <br>
+                        </p>
+
+                </article>
+            </div>
+        </section>
+
+        <section class="container">
+            
+            <aside>
+
+                <article class="card">
+                    <h3>Quick Facts about the Developer:</h3>
+                    <p>
+                        1. Has an interest in Game Development, along with the processes of creating Video
+                        Games.<br>
+                        2. Favorite Game Genre is Real-Time Strategy.<br>
+                        3. Favorite Genre of Fiction is Science Fiction.
+                    </p>
+                    <h3>Academic Goals:</h3>
+                    <p>
+                        My goal for the first year to learn and work hard as well as adjust to Collage Life. But my
+                        overall goal is to become an Indie Game Developer.
+                    </p>
+                </article>
+            </aside>
+        </section>
+
     </main>
 
 

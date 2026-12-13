@@ -27,56 +27,52 @@
         </nav>
     </header>
 
-    <!-- Hidden state controller -->
-    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
-
-    <!-- Top Header / Toggle Button -->
-    <header class="topbar">
-        <label for="sidebar-toggle" class="toggle-btn">
-            <span aria-hidden="true">☰</span> Menu
-        </label>
-    </header>
-
-    <!-- Dark backdrop for mobile (clicking it closes the sidebar) -->
-    <label for="sidebar-toggle" class="sidebar-overlay">
-        <span class="sr-only">✕</span>
-    </label>
-
-    <!-- Left Sidebar Addon -->
-    <aside class="left-sidebar">
-        <div class="sidebar-header">
-            <h2>Email Us!</h2>
-            <label for="sidebar-toggle" class="close-btn">
-                <span aria-hidden="true">✕</span>
-            </label>
-        </div>
-
-        <address class='sidebar-nav'>
-            <a href="https://github.com/wabartolome-spec" target="_blank"
-                rel="noopener noreferrer"><strong>Github</strong></a>
-            <a href="mailto:hello@example.com"><strong>Email us</strong></a>
-        </address>
-    </aside>
-
     <main id="main-content" class="container">
         <section class="hero-section">
-            <img src="assets/images/profile.webp" alt="Profile Photo" class="circle-img" width="300" height="300">
-            <h1>Contact Us</h1>
+            <h1>Contact</h1>
             <p>Have a question or project in mind? Send a message below.</p>
         </section>
 
-        <section class="card">
-            <h2>Contact Us</h2>
-            <form action="/submit-form" method="POST">
-                <label for="name">Name:</label>
-                <input type="text" id="name" required>
-                <label for="email">Email:</label>
-                <input type="email" id="email" required>
-                <label for="message">Message:</label>
-                <textarea id="message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
+        <section class="container">
+            <h2>Contact Me</h2>
+            <article class="card">
+                <form action="/submit-form" method="POST">
+                    <label for="name">&#x1F464;&#xFE0E; Full Name:</label>
+                    <input type="text" id="name" required>
+                    <label for="email">&#9993;&#xFE0E; Email:</label>
+                    <input type="email" id="email" required>
+                    <label for="message">&#128489;&#65038; Message:</label>
+                    <textarea id="message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </article>
         </section>
+
+        <aside>
+            <section class="container">
+                <h2>Direct Links</h2>
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Gmail</h3>
+                        <p>
+                            Best for peer review notes, feedback, questions, suggestions, and inquiries.
+                        </p>
+                        <a href="mailto:wabartolome@my.cspc.edu.ph"><strong>Email Wayne Matthew P.
+                                Bartolome</strong></a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Github</h3>
+                        <p>
+                            Best for code questions, pull request feedback, browsing my repositories, or viewing the
+                            code behind this E-Portfolio.
+                        </p>
+                        <a href="https://github.com/wabartolome-spec" target="_blank"
+                            rel="noopener noreferrer"><strong>View wabartolome-spec on Github</strong></a>
+                    </article>
+                </div>
+            </section>
+        </aside>
     </main>
 
     <footer class="site-footer">
